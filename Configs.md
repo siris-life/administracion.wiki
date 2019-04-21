@@ -23,6 +23,21 @@ Un string con varias lineas se puede escribir asi: `"Primera Linea\nSegunda Line
 
 Un array es una serie de varios valores. Por ejemplo: `{20.43, 109.98}` es un array que contiene dos numeros: `20.43` y `109.98`. Tienen varias utilidades, como representar coordenadas, listas de items, etc.
 
+Un array puede contener otros arrays como elementos. Por ejemplo:
+
+```cpp
+{
+	{ "hgun_Rook40_F", "", 6500, 3250, "" },
+	{ "hgun_Pistol_01_F", "", 7000, 3500, "" },
+	{ "hgun_Pistol_heavy_02_F", "", 9850, 4925, "" },
+	{ "hgun_ACPC2_F", "", 11500, 5750, "" },
+	{ "SMG_05_F", "", 18000, 9000, "" },
+	{ "hgun_PDW2000_F", "", 20000, 10000, "" }
+}
+```
+
+Notese que todos los arrays tienen sus elementos separados con comas. Despues del ultimo elemento de un array no hay coma; esto se tiene que tener en cuenta al añadir elementos nuevos al final, borrar el ultimo elemento o al cambiar elementos de orden.
+
 ### Clases
 
 La clase es una unidad de configuracion que tiene un **nombre unico**, y una serie de **miembros**. Estos miembros pueden ser otras clases, entre otros muchos.
